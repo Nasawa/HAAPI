@@ -1,5 +1,8 @@
 # Test requirements for HAAPI
-pytest>=7.4.0
-pytest-homeassistant-custom-component>=0.13.0
-pytest-asyncio>=0.21.0
-pytest-cov>=4.1.0
+#
+# pytest-homeassistant-custom-component pins exact versions of pytest,
+# pytest-asyncio and pytest-cov to match the Home Assistant release it
+# targets, so they are not listed here: separate lower bounds can only
+# conflict with those pins (Dependabot PRs #26-#28 failed that way).
+# Keep this at or above the HA minimum in hacs.json.
+pytest-homeassistant-custom-component>=0.13.375
